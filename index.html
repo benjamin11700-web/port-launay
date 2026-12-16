@@ -63,6 +63,8 @@ nav.scrolled{background:rgba(11,42,58,.92);backdrop-filter:blur(10px);box-shadow
 .btn:hover{transform:translateY(-3px)}
 .btn.gold{background:var(--gold);color:var(--deep);box-shadow:0 8px 24px rgba(217,164,65,.35)}
 .btn.ghost{border:1.5px solid rgba(255,255,255,.6);color:#fff}
+.cta .btn.ghost{background:rgba(11,42,58,.38);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+@media(max-width:600px){.cta{gap:.6rem}.cta .btn{padding:.75rem 1rem;font-size:.86rem}.cta .btn.gold{flex-basis:100%;justify-content:center}.cta .btn.ghost{flex:1 1 0;justify-content:center;white-space:nowrap}}
 .btn.ghost:hover{background:rgba(255,255,255,.12)}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
 .scroll-hint{position:absolute;bottom:1.5rem;left:50%;transform:translateX(-50%);z-index:6;width:26px;height:42px;border:2px solid rgba(255,255,255,.7);border-radius:14px}
@@ -541,6 +543,7 @@ footer{background:#071c27;color:#8fa6ae;padding:3rem clamp(1.2rem,6vw,5rem) 2rem
     <div class="cta">
       <a href="#commune" class="btn gold">Découvrir la commune ↓</a>
       <a href="#demarches" class="btn ghost">Démarches en ligne</a>
+      <a href="#infos" class="btn ghost">Horaires et contact</a>
     </div>
   </div>
 
@@ -852,7 +855,7 @@ footer{background:#071c27;color:#8fa6ae;padding:3rem clamp(1.2rem,6vw,5rem) 2rem
           <a href="https://gnau7.operis.fr/payschateaulinporzay/" target="_blank" rel="noopener">Urbanisme en ligne</a>
           <a href="#/infos-pratiques">Infos pratiques</a>
           <a href="#demarches">Toutes les démarches</a>
-          <a href="#">Citykomi</a>
+          <a href="#/actualites/a-citykomi">Citykomi</a>
         </div>
       </div>
     </div>
